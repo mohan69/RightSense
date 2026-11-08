@@ -91,7 +91,10 @@ export default function ConfirmIqPage() {
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-brand-700">Product ownership and delivery</p>
             <h2 className="mt-3 text-2xl font-semibold text-ink-900">ConfirmIQ is a RightSense product.</h2>
             <p className="mt-4 max-w-3xl leading-relaxed text-ink-600">RightSense Technologies owns and develops ConfirmIQ. Advaitha, the consulting and transformation practice of RightSense, helps shape the operating architecture, controls and adoption approach for commodity trading workflows.</p>
-            <a href="https://advaitha.tech/commodity-trading" className="mt-5 inline-flex items-center gap-2 font-semibold text-brand-700 hover:text-brand-800">
+            <a href="https://confirmiq.in" className="mt-5 inline-flex items-center gap-2 font-semibold text-brand-700 hover:text-brand-800">
+              Visit ConfirmIQ <ArrowRight className="h-4 w-4" />
+            </a>
+            <a href="https://advaitha.tech/commodity-trading" className="mt-3 inline-flex items-center gap-2 font-semibold text-brand-700 hover:text-brand-800">
               Explore Advaitha’s commodity trading architecture <ArrowRight className="h-4 w-4" />
             </a>
           </div>
