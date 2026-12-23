@@ -18,6 +18,8 @@ export function EntryOfferingSection() {
                 "One plant, project, product family or order cohort",
                 "Read-only evidence before any integration commitment",
                 "Human approval for commercial and operational decisions",
+                "Finance-agreed baseline and all-in proof cost ceiling",
+                "One workflow and one small change for its users",
                 "Modeled value kept separate from verified value",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2 text-sm leading-relaxed text-blue-50">
