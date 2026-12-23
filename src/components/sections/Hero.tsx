@@ -27,13 +27,14 @@ export function Hero() {
         </p>
 
         <p className="mt-4 text-base text-blue-100/70 max-w-3xl mx-auto leading-relaxed">
-          Prove measurable business value before you scale AI. Start with one economically important problem; our founders lead the evidence, the proof and the decision to scale.
+          Prove measurable business value before you scale AI. Start with one economically important problem, agree the full cost of the proof with Finance, and demonstrate an outcome the process owner can sustain.
         </p>
 
         <div className="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-blue-100/80">
           <span className="inline-flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-emerald-300" /> Read-only first</span>
           <span className="inline-flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-emerald-300" /> Human decision authority</span>
           <span className="inline-flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-emerald-300" /> Value verified before scale</span>
+          <span className="inline-flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-emerald-300" /> Scoped cost and adoption plan</span>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
