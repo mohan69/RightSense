@@ -71,7 +71,7 @@ export default function ConfirmIqPage() {
               ["Human decision", "Record reviewer resolution and approval before creating the downstream trade record."],
               ["Access and audit", "For a pilot, agree access, retention, reviewer identity and change logging with the customer before data is used."],
               ["CTRM handoff", "Map approved output to the customer's agreed test schema and verify the result in a non-production environment."],
-              ["Measure before scale", "Track extraction accuracy, exception rate, review time and handoff success against a baseline."],
+              ["Measure before scale", "Compare review time, exception ageing, extraction accuracy and test handoff success against the existing workflow. Agree a pilot budget and assess all-in cost per approved record, including AI usage, human review and rework."],
             ].map(([title, description]) => (
               <article key={title} className="rounded-xl border border-line bg-white p-5">
                 <h3 className="font-semibold text-ink-900">{title}</h3>
@@ -103,7 +103,7 @@ export default function ConfirmIqPage() {
 
       <CTASection
         title="Validate ConfirmIQ on a small, redacted sample."
-        subtitle="Agree representative trade documents from marketers, brokers and traders, a test schema, reviewer controls and a baseline before the pilot. Then assess accuracy, exception handling, review time and CTRM test handoff."
+        subtitle="Agree a representative, redacted sample, one workflow owner, reviewer controls and a test schema. Establish the current cost and quality baseline before testing; expand only if the pilot meets the agreed budget, acceptance and adoption criteria."
         primaryCta={{ label: "Discuss a ConfirmIQ pilot", href: "mailto:contact@rightsense.in?subject=ConfirmIQ%20pilot" }}
         secondaryCta={{ label: "Explore Advaitha commodity trading", href: "https://advaitha.tech/commodity-trading" }}
       />
