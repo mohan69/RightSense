@@ -74,10 +74,8 @@
   scrollbar-width: thin;
 }
 
-html,
-body {
-  height: 100%;
-}
+html { min-height: 100%; }
+body { min-height: 100dvh; }
 
 body {
   background-color: var(--color-surface);
@@ -175,3 +173,7 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-ink-400);
 }
+
+/* Keep linked headings beneath the sticky header. */
+:where(main [id]) { scroll-margin-top: 6rem; }
+@media (max-width: 767px) { :where(main [id]) { scroll-margin-top: 9rem; } }

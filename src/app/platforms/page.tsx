@@ -114,7 +114,7 @@ export default function PlatformsPage() {
           </div>
           <div className="mt-10 rounded-2xl border border-brand-200 bg-brand-50 p-6 text-center">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-700">RightSense Enterprise Intelligence</p>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-ink-700">One governed layer for enterprise truth, explainable decisions, embedded workflows, and verified value — with each product contributing its own evidence and learning signals.</p>
+            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-ink-700">A focused portfolio for explainable decisions, governed workflows, verified value and access to specialist expertise. Each offering is scoped separately; any technical integration is agreed during discovery.</p>
           </div>
         </div>
       </section>

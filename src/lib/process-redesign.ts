@@ -30,7 +30,7 @@ export const processCases = [
     data: "PLM/PDM task history, drawings and approved revisions; ECO/ECR records; ERP order dependencies; engineering capacity and skills; quality/rework records. Unreleased drawings must not become production instructions.",
     kpis: ["Release lead time = elapsed days from complete design input to authorized release, by complexity.", "Queue age = days each ready-for-review task waits for a reviewer.", "Revision-related rework = recorded hours or cost attributed to wrong/incomplete revisions.", "Handoff compliance = downstream tasks using the approved revision / tasks sampled."],
     measurement: "Baseline queue and release times for a comparable product family. Track median and P90 cycle time plus quality escapes as a guardrail. Value only documented rework avoided or capacity redeployed to agreed productive work.",
-    accelerator: "PulseIQ can support dependency visibility. TalentPulse can support capacity and skills visibility where appropriate."
+    accelerator: "PulseIQ can support dependency visibility using approved evidence."
   },
   {
     slug: "procurement-supplier-risk", title: "Procurement / supplier risk", outcome: "Reduce material surprises and expedite cost",
@@ -52,7 +52,7 @@ export const processCases = [
     data: "Approved ERP/finance/CRM/MES metrics; KPI dictionary; action log and meeting decisions; business calendar and ownership map. Access must respect finance, employee and customer confidentiality.",
     kpis: ["Preparation effort = measured hours spent producing the management pack per cycle.", "Decision latency = elapsed time from a decision-ready exception to the recorded decision.", "Action closure = actions completed with evidence by due date / actions due.", "Verified value = finance-approved attributable benefit, reported separately from modeled exposure."],
     measurement: "Observe several baseline review cycles, then compare preparation time, decision latency and closure quality over the proof period. Treat time released as capacity until redeployment or actual cost removal is evidenced.",
-    accelerator: "PulseIQ can support evidence and outcome reviews. TalentPulse can add capacity context when workforce readiness affects delivery."
+    accelerator: "PulseIQ can support evidence and outcome reviews. CloudCXO can help identify relevant specialist expertise where needed."
   },
   {
     slug: "plant-energy-yield-quality", title: "Plant energy, yield and quality", outcome: "Reduce energy intensity without sacrificing yield, quality or safety",

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, CircleDollarSign, Handshake, Radar, ShieldCheck } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 const steps = [
   {
@@ -48,14 +49,11 @@ export function ProofFirstSection() {
               No meaningful value demonstrated → no reason to buy the platform. Meaningful value demonstrated → agree how to verify it, then decide together whether continuous use is justified.
             </div>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/contact">
-                <Button>
+              <Link href="/contact" className={cn(buttonVariants(), "min-h-11")}>
                   Discuss a Value Proof
                   <ArrowRight className="h-4 w-4" />
-                </Button>
-              </Link>
-              <a href="https://pulseiq.co.in/book-demo" target="_blank" rel="noreferrer">
-                <Button variant="outline">See PulseIQ Value Proof</Button>
+                </Link>
+              <a href="https://pulseiq.co.in/book-demo" target="_blank" rel="noreferrer" className={cn(buttonVariants({ variant: "outline" }), "min-h-11")}>See PulseIQ Value Proof
               </a>
             </div>
           </div>
