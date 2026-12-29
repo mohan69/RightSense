@@ -1,0 +1,14 @@
+import { TrustPage } from "@/components/sections/TrustPage";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({ title: "Privacy notice", description: "How the RightSense corporate website handles business enquiries.", path: "/privacy" });
+
+export default function PrivacyPage() {
+  return <TrustPage title="Privacy notice" intro="This notice describes the corporate website rightsense.in. Product services and separately agreed customer engagements may have their own notices and contractual data-handling terms.">
+    <section><h2>Business enquiries</h2><p>When you submit an enquiry, you choose to provide your name, company, work email, optional phone, industry, business priority, high-level question, enquiry topic, reference and request for follow-up. We use that information to route the enquiry to our business team, respond and assess next steps. An enquiry does not create an account or subscribe you to marketing.</p></section>
+    <section><h2>Website operation</h2><p>Hosting and security systems may process technical information such as IP addresses, browser details and access records to operate the site and limit abuse. Public demonstrations are illustrative; do not enter production credentials, trade secrets, sensitive individual data, or confidential documents into the website enquiry form.</p></section>
+    <section><h2>Delivery and access</h2><p>When the configured enquiry service is enabled, the website sends the enquiry through Resend as an email delivery provider to the designated RightSense business mailbox. The service receives the enquiry details needed to deliver it. Authorised team members may review the enquiry and correspond with you. The website does not create a separate enquiry account or database record. Contacting us directly by email uses your email provider and our business mail service.</p></section>
+    <section><h2>Retention and your choices</h2><p>Business correspondence may be kept while responding to an enquiry or maintaining an agreed commercial relationship, and as needed for applicable legal or operational responsibilities. You can ask us to close an enquiry, update your details or request deletion, correction or access, subject to applicable requirements. We will review and respond to those requests through the contact below. You can withdraw a request for follow-up at any time.</p></section>
+    <section><h2>International processing and security</h2><p>Hosting and email providers may process information outside India. Specific processing locations, retention controls and safeguards must be reviewed for each service or engagement; we do not make a blanket commitment to India-only processing or absolute security. Before sharing confidential enterprise data, agree the scope, access arrangements and relevant contractual safeguards with us.</p></section>
+  </TrustPage>;
+}

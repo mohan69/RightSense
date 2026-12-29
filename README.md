@@ -1,8 +1,8 @@
 # RightSense Technologies — Marketing Website
 
 The homepage position is **Enterprise AI. Measurable Business Outcomes.**
-RightSense is focused on a founder-led initial cohort of five manufacturing
-clients. PulseIQ is the initial operating-intelligence entry offering; the
+RightSense is seeking a founder-led initial cohort of up to five manufacturing
+clients for its current PulseIQ proof-first initiative. PulseIQ is the initial operating-intelligence entry offering; the
 48-Hour Outcome Diagnostic defines the smallest evidence path and proof worth
 running. WinsProposal is the purpose-built option when RFQ, proposal or pricing
 performance is the selected problem.
@@ -26,7 +26,8 @@ Parent brand site for RightSense Technologies and its AI-native intelligence pla
 
 - **PulseIQ** — Enterprise Operating Intelligence Platform
 - **WinsProposal** — Revenue and Proposal Intelligence Platform
-- **TalentPulse** — AI-Native Talent Intelligence Platform
+- **ConfirmIQ** — Assisted trade capture and validation
+- **CloudCXO** — Fractional executive leadership and specialist expertise
 
 ## Stack
 
@@ -43,6 +44,7 @@ npm run dev      # local dev server
 npm run build    # production build
 npm run start    # serve production build
 npm run lint     # eslint
+npm test         # mocked enquiry validation and delivery tests
 ```
 
 ## Hostinger VPS review staging
@@ -68,3 +70,5 @@ existing containers.
 use-case detail pages. `npm run lint` checks source quality. The order demo
 should also be walked through in a browser using the stale-evidence, rejection,
 approval and value-verification paths.
+
+For the staged corporate intake and trust review, see [website QA release gates](docs/website-qa-remediation-release-gates.md).

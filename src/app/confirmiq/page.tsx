@@ -104,7 +104,7 @@ export default function ConfirmIqPage() {
       <CTASection
         title="Validate ConfirmIQ on a small, redacted sample."
         subtitle="Agree a representative, redacted sample, one workflow owner, reviewer controls and a test schema. Establish the current cost and quality baseline before testing; expand only if the pilot meets the agreed budget, acceptance and adoption criteria."
-        primaryCta={{ label: "Discuss a ConfirmIQ pilot", href: "mailto:contact@rightsense.in?subject=ConfirmIQ%20pilot" }}
+        primaryCta={{ label: "Discuss a ConfirmIQ pilot", href: "/contact?source=confirmiq-pilot" }}
         secondaryCta={{ label: "Explore Advaitha commodity trading", href: "https://advaitha.tech/commodity-trading" }}
       />
     </>
