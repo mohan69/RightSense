@@ -6,6 +6,8 @@ part of this change.
 
 ## Release gates
 
+Dependency security: the original pinned Next.js 16.4.1 build warned of known vulnerabilities. The official [15 December 2026 security release](https://nextjs.org/blog/december-2026-security-release) specifies Next 16.5.2 for active LTS. Stage that minimum version and matching lint config in a distinct dependency commit, rerun checks, and re-evaluate the advisory before release. This is a version-range finding, not evidence of an exploited website.
+
 1. Owner and appropriate counsel review the new corporate website privacy
    notice, website terms and security & data handling draft; confirm legal
    identity from current records, applicable obligations, retention periods,
