@@ -3,6 +3,8 @@ import { ContactForm } from "@/components/forms/ContactForm";
 import { PageHero } from "@/components/sections/PageHero";
 import { contactPage } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
+import { safeSource } from "@/lib/enquiry";
+import { companyIdentity } from "@/lib/trust";
 
 export const metadata: Metadata = pageMetadata({
   title: contactPage.hero.title,
@@ -10,7 +12,8 @@ export const metadata: Metadata = pageMetadata({
   path: "/contact",
 });
 
-export default function ContactPage() {
+export default async function ContactPage({ searchParams }: { searchParams: Promise<{ source?: string | string[] }> }) {
+  const source = safeSource((await searchParams).source);
   return (
     <>
       <PageHero
@@ -24,7 +27,7 @@ export default function ContactPage() {
           <div className="grid gap-10 lg:grid-cols-5 lg:gap-12">
             <div className="lg:col-span-3">
               <div className="rounded-2xl border border-line bg-canvas p-7 sm:p-8">
-                <ContactForm />
+                <ContactForm key={source} source={source} />
               </div>
             </div>
             <div className="lg:col-span-2">
@@ -72,9 +75,10 @@ export default function ContactPage() {
                       Location
                     </dt>
                     <dd className="mt-1 text-sm text-ink-700">
-                      {contactPage.details.location}
+                      {companyIdentity.address}
                     </dd>
                   </div>
+                <div><dt className="text-xs font-semibold uppercase tracking-wide text-ink-500">CIN / GSTIN</dt><dd className="mt-1 text-sm text-ink-700 break-all">{companyIdentity.cin}<br />{companyIdentity.gstin}</dd></div>
                 </dl>
               </div>
             </div>

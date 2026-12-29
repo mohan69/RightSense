@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 
 export default function NotFound() {
   return (
@@ -12,8 +12,7 @@ export default function NotFound() {
         The page you are looking for does not exist or has moved.
       </p>
       <div className="mt-8">
-        <Link href="/">
-          <Button>Return home</Button>
+        <Link href="/" className={buttonVariants()}>Return home
         </Link>
       </div>
     </section>

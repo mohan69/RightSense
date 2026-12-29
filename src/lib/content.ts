@@ -35,6 +35,8 @@ import type {
   WhyRightSense,
 } from "@/types/site";
 
+import { industries as enquiryIndustries, risks as enquiryRisks } from "@/lib/enquiry";
+
 export const siteConfig = {
   name: "RightSense Technologies",
   shortName: "RightSense",
@@ -54,7 +56,8 @@ export const primaryNav: NavItem[] = [
   { label: "Platforms", href: "/platforms" },
   { label: "PulseIQ", href: "/pulseiq" },
   { label: "WinsProposal", href: "/winsproposal" },
-  { label: "TalentPulse", href: "/talentpulse" },
+  { label: "ConfirmIQ", href: "/confirmiq" },
+  { label: "CloudCXO", href: "https://cloudcxo.in" },
   { label: "Industries", href: "/industries" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -110,17 +113,12 @@ export const platforms = [
     ],
   },
   {
-    name: "TalentPulse",
-    href: "/talentpulse",
-    summary: "AI-Native Talent Intelligence Platform",
+    name: "CloudCXO",
+    href: "https://cloudcxo.in",
+    summary: "Fractional executive leadership & specialist expertise",
     icon: "Users",
-    description:
-      "Reads workforce signals across hiring, capacity, performance, and attrition to surface what leadership cannot see in HRMS alone.",
-    outcomes: [
-      "Capacity and skill visibility",
-      "Attrition and bench risk early-warning",
-      "Productivity baselines by team",
-    ],
+    description: "Connects businesses with fractional executives and specialists for defined business priorities. Free registration; engagement terms and any fees are agreed upfront.",
+    outcomes: ["Executive-level judgement for scoped priorities", "Specialist expertise without a full-time commitment", "Curated introductions subject to review"],
   },
 ] as const;
 
@@ -558,10 +556,10 @@ export const platformsPage = {
     eyebrow: "The portfolio",
     title: "A portfolio architecture for RightSense Enterprise Intelligence.",
     subtitle:
-      "Advaitha sets the strategy and governance spine. ConfirmIQ, WinsProposal, PulseIQ, and TalentPulse support governed trade capture, revenue, operating, and workforce decisions.",
+      "Advaitha sets the strategy and governance spine. PulseIQ, WinsProposal and ConfirmIQ support governed operating, proposal and trade decisions. CloudCXO connects businesses with fractional executives and specialists.",
   },
   portfolioIntro:
-    "Each product has a distinct job. Together they support governed trade capture, revenue, operating and workforce decisions, with strategy and decision rights defined up front.",
+    "Each offering has a distinct job: governed operating intelligence, proposal workflows, trade capture, strategy and decision architecture, or access to executive and specialist expertise.",
   portfolioLogicTitle: "What each platform does",
   portfolioLogic: [
     {
@@ -593,16 +591,16 @@ export const platformsPage = {
         "Provides the purpose-built workflow when RFQ, proposal or pricing performance is the scoped problem.",
     },
     {
-      platform: "TalentPulse",
-      role: "Talent and productivity intelligence",
-      href: "/talentpulse",
+      platform: "CloudCXO",
+      role: "Fractional executive leadership & specialist expertise",
+      href: "https://cloudcxo.in",
       description:
-        "Surfaces workforce capacity, skill, attrition, and productivity signals leadership cannot see in HRMS alone.",
+        "Curated introductions to fractional executives and specialists for defined business priorities. Free registration; engagement terms and any fees are agreed upfront.",
     },
   ] satisfies PortfolioRole[],
   connectionTitle: "How the portfolio connects",
   connectionBody:
-    "Advaitha defines the guardrails and decision rights. Assisted trade capture (ConfirmIQ), revenue intelligence (WinsProposal), operating intelligence (PulseIQ), and workforce intelligence (TalentPulse) support connected enterprise decisions. PulseIQ can add supply-network agents for plant-wide MRP-based procurement planning and commercially governed customer responses. Use each platform where it fits a defined workflow, with evidence and approval responsibilities made explicit.",
+    "Advaitha defines the guardrails and decision rights. Assisted trade capture (ConfirmIQ), revenue intelligence (WinsProposal) and operating intelligence (PulseIQ) support specific enterprise workflows. PulseIQ can add supply-network agents for plant-wide MRP-based procurement planning and commercially governed customer responses. CloudCXO helps when additional executive or specialist expertise is needed; no shared technical integration is implied.",
   cta: {
     title: "Start with PulseIQ. Add the others when ready.",
     subtitle:
@@ -807,7 +805,7 @@ export const pulseiqPage = {
   cta: {
     title: "See PulseIQ in your business, on one economically important problem.",
     subtitle:
-      "Bring your financials, your strategy deck, and your Excel trackers. Leave with a board-ready view of enterprise truth.",
+      "Bring one high-level business question. We agree a governed evidence path before reviewing any financials or confidential documents.",
     primaryCta: { label: "Bring Your Business Problem", href: "/contact?source=business-problem-intake" },
     secondaryCta: { label: "Visit PulseIQ.co.in", href: "https://www.pulseiq.co.in/" },
   },
@@ -914,92 +912,7 @@ export const winsproposalPage = {
   },
 } as const;
 
-export const talentpulsePage = {
-  hero: {
-    eyebrow: "TalentPulse",
-    title: "TalentPulse: AI-Native Talent Intelligence Platform",
-    subtitle:
-      "Hire faster. Hire better. Talent intelligence for project-driven, delivery-heavy, and GCC-style teams — connecting delivery readiness, staffing visibility, recruiter productivity, candidate intelligence, project capacity, and skills visibility.",
-  },
-  capabilities: {
-    title: "Capabilities",
-    items: [
-      {
-        title: "Candidate intelligence",
-        description:
-          "Builds a structured view of every candidate — skills, history, fit signals — from resumes, profiles, and recruiter notes.",
-      },
-      {
-        title: "Recruiter cockpit",
-        description:
-          "Surfaces where the pipeline is stuck, who is overloaded, and which roles are aging beyond plan.",
-      },
-      {
-        title: "Talent pipeline",
-        description:
-          "A live view of sourcing, screening, interview, and offer stages — by role, business unit, and recruiter.",
-      },
-      {
-        title: "Workforce capability mapping",
-        description:
-          "Maps the skills the business has today, the skills it will need, and the gap in between.",
-      },
-      {
-        title: "Role-fit intelligence",
-        description:
-          "Scores candidate fit against role profiles using structured evidence, not gut feel.",
-      },
-      {
-        title: "Productivity signals",
-        description:
-          "Connects hiring, capacity, and productivity data to expose where talent decisions are blocking outcomes.",
-      },
-      {
-        title: "Hiring velocity analytics",
-        description:
-          "Time-to-fill, time-to-hire, source effectiveness, and funnel conversion by role and channel.",
-      },
-    ] satisfies Capability[],
-  },
-  useCases: {
-    title: "Use cases",
-    items: [
-      "GCC hiring visibility",
-      "Project staffing readiness",
-      "Bench and capacity planning",
-      "Recruiter productivity",
-      "Candidate pipeline intelligence",
-      "Skills and delivery readiness",
-    ],
-  },
-  outcomes: {
-    title: "Outcomes",
-    items: [
-      "Faster sourcing — shorter time from requisition to shortlist.",
-      "Better candidate quality — higher role-fit scores and lower early attrition.",
-      "Recruiter productivity — more closures per recruiter, with less manual work.",
-      "Workforce capability planning — a current view of skills, capacity, and gaps.",
-      "Talent-to-business outcome alignment — hiring decisions linked to revenue, margin, and execution outcomes.",
-    ],
-  },
-  ecosystem: {
-    title: "Part of the RightSense Enterprise Operating Intelligence stack.",
-    body: "TalentPulse sits alongside PulseIQ and WinsProposal in the RightSense platform family, surfacing talent-specific intelligence — capacity, skills, attrition, productivity — that feeds into the broader Enterprise Truth Map and Executive Cockpit.",
-  },
-  note: "TalentPulse is most relevant when talent decisions affect revenue delivery, project execution, or customer commitments.",
-  fitWithPulseiq: {
-    title: "How TalentPulse fits with PulseIQ",
-    body:
-      "TalentPulse generates the talent and productivity truth layer — capacity, skills, attrition, and productivity signals. PulseIQ consumes that layer to feed its Enterprise Truth Map, Executive Cockpit, and AI Recommendation Engine. Together they form the talent and operating intelligence core of the RightSense platform family.",
-  } satisfies FitWithPlatform,
-  cta: {
-    title: "See TalentPulse in your hiring funnel.",
-    subtitle:
-      "Visit the TalentPulse product site or talk to our team about a talent intelligence pilot.",
-    primaryCta: { label: "Discuss Talent Intelligence", href: "https://pulseiq.co.in/book-demo" },
-    secondaryCta: { label: "Talk to our team", href: "/contact" },
-  },
-} as const;
+
 
 export const assessmentPage = {
   hero: {
@@ -1455,7 +1368,7 @@ export const diagnosticPage: DiagnosticPageContent = {
   cta: {
     title: "Bring one economically important business problem",
     subtitle:
-      "Bring your business question, your financials, your compliance documentation, and your strategy deck. We will show you what connected enterprise truth looks like — across revenue, operations, margin, compliance, vendor ecosystem, and AI governance.",
+      "Bring one high-level business question. We will agree the required evidence, business owner and confidentiality boundaries before any sensitive material is shared.",
     primaryCta: { label: "Bring Your Business Problem", href: "/contact?source=business-problem-intake" },
     secondaryCta: { label: "Talk to a Co-Founder", href: "/about" },
   },
@@ -1648,13 +1561,13 @@ export const aboutPage = {
   foundingTeam: {
     title: "Founding Team",
     subtitle:
-      "RightSense Technologies Private Limited was founded in 2018 by enterprise technology, product, and transformation practitioners with deep experience across ERP, PLM, AI, cybersecurity, product development, customer experience, and digital transformation.",
+      "RightSense Technologies Private Limited was founded in 2018 by enterprise technology, product and transformation practitioners. The current proof-first PulseIQ initiative is seeking an initial cohort of five manufacturing clients, not claiming five existing deployments.",
     members: [
       {
         id: "mohan-babu",
         name: "Mohan Babu",
         role: "Co-Founder & CEO",
-        bio: "Mohan Babu brings 30+ years of experience across enterprise systems, industrial manufacturing, ERP, PLM, proposal engineering, product configuration, program management, and AI-native transformation. He leads RightSense's platform vision across PulseIQ, WinsProposal, and TalentPulse, focused on measurable outcomes across revenue, margin, productivity, and execution.",
+        bio: "Mohan Babu brings 30+ years of experience across enterprise systems, industrial manufacturing, ERP, PLM, proposal engineering, product configuration, program management, and AI-native transformation. He leads RightSense's platform vision across PulseIQ, WinsProposal, ConfirmIQ and CloudCXO, focused on measurable business outcomes.",
         linkedin: "https://in.linkedin.com/in/mohan-babu-77802217",
         image: "/founders/mohan-babu.jpg",
         initials: "MB",
@@ -1722,7 +1635,7 @@ export const aboutPage = {
   cta: {
     title: "Start a business-problem conversation.",
     subtitle:
-      "Bring your business question, your financials, and your strategy deck. We will show you what the truth map looks like in your business.",
+      "Bring one high-level business question. We agree what evidence and safeguards would be needed before any confidential data is shared.",
     primaryCta: { label: "Bring Your Business Problem", href: "/contact?source=business-problem-intake" },
   },
 } as const;
@@ -1774,30 +1687,14 @@ export const contactPage = {
       label: "Industry",
       type: "select",
       required: true,
-      options: [
-        "Industrial manufacturing",
-        "EPC",
-        "Valve manufacturer",
-        "Pump manufacturer",
-        "Industrial equipment OEM",
-        "Project-based manufacturer",
-        "Mid-market enterprise",
-        "Other",
-      ],
+      options: [...enquiryIndustries],
     },
     {
       name: "businessRisk",
       label: "Which business risk should we look at first?",
       type: "select",
       required: true,
-      options: [
-        "Customer distress",
-        "Supplier / sub-tier risk",
-        "Logistics / external disruption",
-        "Revenue & margin",
-        "Delivery confidence",
-        "Shipment & cash",
-      ],
+      options: [...enquiryRisks],
     },
     {
       name: "challenge",
@@ -1848,7 +1745,7 @@ export const whyRightSense: WhyRightSense = {
       icon: "UserCheck",
       title: "Founder-led initial cohort",
       description:
-        "RightSense is focusing on five manufacturing clients so senior ownership stays close to discovery, adoption and value verification.",
+        "RightSense is seeking an initial cohort of up to five manufacturing clients for the current PulseIQ proof-first initiative so senior ownership stays close to discovery, adoption and value verification.",
     },
   ],
 };

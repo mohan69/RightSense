@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 export function EntryOfferingSection() {
   return (
@@ -29,8 +30,7 @@ export function EntryOfferingSection() {
               ))}
             </ul>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/contact?source=pulseiq-founding-cohort">
-                <Button size="lg">Discuss a PulseIQ proof <ArrowRight className="h-4 w-4" /></Button>
+              <Link href="/contact?source=pulseiq-founding-cohort" className={cn(buttonVariants({ size: "lg" }), "max-w-full h-auto min-h-12 whitespace-normal py-3")}>Discuss a PulseIQ proof <ArrowRight className="h-4 w-4 shrink-0" />
               </Link>
               <Link href="/pulseiq" className="inline-flex items-center gap-2 px-3 text-sm font-semibold text-white hover:text-brand-200">
                 Explore PulseIQ <ArrowRight className="h-4 w-4" />
@@ -40,9 +40,9 @@ export function EntryOfferingSection() {
 
           <aside className="rounded-2xl border border-line bg-canvas p-8">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-700">Focused founding cohort</p>
-            <h3 className="mt-3 text-2xl font-semibold text-ink-900">Five manufacturing clients. Founder-led delivery.</h3>
+            <h3 className="mt-3 text-2xl font-semibold text-ink-900">Seeking up to five manufacturing clients. Founder-led delivery.</h3>
             <p className="mt-4 text-sm leading-relaxed text-ink-600">
-              RightSense is concentrating its initial execution on five manufacturing clients so discovery, data mapping, adoption and value verification stay close to the founders.
+              For its current PulseIQ proof-first initiative, RightSense is seeking up to five manufacturing clients so discovery, data mapping, adoption and value verification stay close to the founders.
             </p>
             <div className="mt-7 border-t border-line pt-6">
               <p className="text-sm font-semibold text-ink-900">Where WinsProposal fits</p>

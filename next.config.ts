@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   output: "standalone",
   async redirects() {
     return [
+      { source: "/privacy-policy", destination: "/privacy", permanent: false },
       { source: "/48-hour-diagnostic", destination: PULSEIQ_BOOK_DEMO, permanent: true },
       { source: "/assessment", destination: PULSEIQ_BOOK_DEMO, permanent: true },
     ];
