@@ -5,6 +5,7 @@ import { PageHero } from "@/components/sections/PageHero";
 import { SectionHeader } from "@/components/sections/SectionHeader";
 import { aboutPage } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
+import { companyIdentity } from "@/lib/trust";
 
 export const metadata: Metadata = pageMetadata({
   title: aboutPage.hero.title,
@@ -95,7 +96,7 @@ export default function AboutPage() {
               {aboutPage.company.name}
             </p>
             <p className="mt-1 text-sm text-ink-600">
-              {aboutPage.company.location}
+              {companyIdentity.address}<br />CIN: {companyIdentity.cin}<br />GSTIN: {companyIdentity.gstin}
             </p>
           </div>
         </div>

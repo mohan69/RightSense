@@ -22,12 +22,7 @@ const canonicalCopy: Record<string, { summary: string; description: string; outc
       "Turns complex industrial opportunities, proposals, RFP responses and pricing decisions into a governed learning loop that improves qualification, response speed, win rate and margin discipline.",
     outcomes: ["Faster proposal execution", "Stronger qualification and pricing discipline", "Win/loss learning across opportunities"],
   },
-  TalentPulse: {
-    summary: "Talent Intelligence",
-    description:
-      "Connects hiring, workforce capacity, skills, readiness and productivity signals so leaders can see whether the organization has the people and capability to deliver its commitments.",
-    outcomes: ["Capacity and skill visibility", "Readiness and attrition risk", "Workforce signals connected to delivery outcomes"],
-  },
+
 };
 
 export function PlatformsSection() {
@@ -37,7 +32,7 @@ export function PlatformsSection() {
         <SectionHeader
           eyebrow="RightSense ecosystem"
           title="Clear roles. Accelerators where they help."
-          subtitle="Advaitha designs Human + AI decision architecture, strategy and governance. RightSense redesigns and implements the process, supports adoption and verifies outcomes. PulseIQ, WinsProposal and TalentPulse accelerate relevant parts of the work."
+          subtitle="Advaitha designs Human + AI decision architecture, strategy and governance. RightSense redesigns and implements the process, supports adoption and verifies outcomes. PulseIQ, WinsProposal and ConfirmIQ accelerate relevant workflows; CloudCXO connects teams with executive and specialist expertise."
         />
 
         <a

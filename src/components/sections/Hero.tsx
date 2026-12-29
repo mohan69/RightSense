@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Factory, ShieldCheck } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 export function Hero() {
   return (
@@ -38,17 +39,13 @@ export function Hero() {
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
-          <Link href="/contact?source=business-problem-intake">
-            <Button size="lg" className="px-7 shadow-lg">
+          <Link href="/contact?source=business-problem-intake" className={cn(buttonVariants({ size: "lg" }), "max-w-full h-auto min-h-12 whitespace-normal px-5 py-3 shadow-lg sm:px-7")}>
               Bring Your Business Problem
               <ArrowRight className="h-4 w-4" />
-            </Button>
-          </Link>
-          <Link href="#featured-use-cases">
-            <Button variant="outlineDark" size="lg" className="px-7">
+            </Link>
+          <Link href="#featured-use-cases" className={cn(buttonVariants({ variant: "outlineDark", size: "lg" }), "max-w-full h-auto min-h-12 whitespace-normal px-5 py-3 sm:px-7")}>
               See Two Use Cases
-            </Button>
-          </Link>
+            </Link>
         </div>
       </div>
     </section>
